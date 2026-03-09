@@ -1,0 +1,4 @@
+# GitHub Pages 설정 비활성화
+# Streamlit/Docker 앱이므로 정적 사이트 호스팅 필요 없음
+
+# 이 파일은 GitHub가 Pages 실행을 시도하지 않도록 신호합니다
